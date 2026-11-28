@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -19,24 +20,24 @@
         }
 
         header {
-    background: #111827;
-    color: white;
-    padding: 12px 18px;
-    text-align: center;
-    position: relative;
-    z-index: 1000;
-}
+            background: #111827;
+            color: white;
+            padding: 12px 18px;
+            text-align: center;
+            position: relative;
+            z-index: 1000;
+        }
 
-header h1 {
-    margin: 0;
-    font-size: 26px;
-}
+        header h1 {
+            margin: 0;
+            font-size: 26px;
+        }
 
-header p {
-    margin: 3px 0 0;
-    opacity: 0.8;
-    font-size: 14px;
-}
+        header p {
+            margin: 3px 0 0;
+            opacity: 0.8;
+            font-size: 14px;
+        }
 
         #map {
             height: calc(100vh - 90px);
@@ -59,33 +60,39 @@ header p {
             color: red;
             font-weight: bold;
         }
+
         .painel {
-    margin-top: 8px;
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    flex-wrap: wrap;
-    font-size: 14px;
-}
+            margin-top: 8px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            font-size: 14px;
+        }
 
-.painel span {
-    background: rgba(255, 255, 255, 0.08);
-    padding: 5px 10px;
-    border-radius: 20px;
-}
+        .painel span {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 5px 10px;
+            border-radius: 20px;
+        }
 
-.painel strong {
-    font-size: 16px;
-}
+        .painel strong {
+            font-size: 16px;
+        }
 
-    
         .leaflet-top.leaflet-left .leaflet-control:has(#controleBusca) {
             position: relative;
             z-index: 2500 !important;
         }
-        #controleBusca, #sugestoesBusca { isolation: isolate; }
+
+        #controleBusca, #sugestoesBusca {
+            isolation: isolate;
+        }
+
         @media (max-width: 600px) {
-            #controleBusca { width: min(280px, calc(100vw - 58px)); }
+            #controleBusca {
+                width: min(280px, calc(100vw - 58px));
+            }
         }
 
         #painelProximas {
@@ -105,53 +112,100 @@ header p {
             color: #111827;
             font-size: 13px;
         }
-        #painelProximas h3 { margin: 0 32px 8px 0; font-size: 16px; }
-        #fecharProximas {
-            position: absolute; top: 6px; right: 6px;
-            width: 28px; height: 28px; padding: 0 !important;
-            font-size: 20px; line-height: 28px;
-            background: #e5e7eb !important; color: #111827 !important;
+
+        #painelProximas h3 {
+            margin: 0 32px 8px 0;
+            font-size: 16px;
         }
-        #controlesLocalizacao { display: flex; flex-direction: row; align-items: center; gap: 6px; }
-        #btnLocalizacao { width: 34px; height: 34px; min-width: 34px; box-sizing: border-box; padding: 0 !important; display: inline-flex; align-items: center; justify-content: center; font-size: 16px !important; flex: 0 0 34px; }\n        #btnProximas { width: auto; box-sizing: border-box; white-space: nowrap; }
-        #btnProximas { margin-top: 0 !important; }
+
+        #fecharProximas {
+            position: absolute;
+            top: 6px;
+            right: 6px;
+            width: 28px;
+            height: 28px;
+            padding: 0 !important;
+            font-size: 20px;
+            line-height: 28px;
+            background: #e5e7eb !important;
+            color: #111827 !important;
+        }
+
+        #controlesLocalizacao {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 6px;
+        }
+
+        #btnLocalizacao {
+            width: 34px;
+            height: 34px;
+            min-width: 34px;
+            box-sizing: border-box;
+            padding: 0 !important;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px !important;
+            flex: 0 0 34px;
+        }
+
+        #btnProximas {
+            width: auto;
+            box-sizing: border-box;
+            white-space: nowrap;
+            margin-top: 0 !important;
+        }
+
         #painelProximas .vaga-proxima {
             padding: 8px 0;
             border-top: 1px solid #e5e7eb;
         }
+
         #painelProximas button {
-            border: 0; border-radius: 6px; padding: 7px 9px;
-            background: #111827; color: white; cursor: pointer;
-        }
-        #btnProximas {
-            margin-top: 6px; display: block; width: 100%;
-            font-size: 13px; font-weight: bold;
-        }
-        @media (max-width: 600px) {
-            #painelProximas { top: 165px; left: 8px; right: auto; }
+            border: 0;
+            border-radius: 6px;
+            padding: 7px 9px;
+            background: #111827;
+            color: white;
+            cursor: pointer;
         }
 
+        #btnProximas {
+            margin-top: 6px;
+            display: block;
+            width: 100%;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            #painelProximas {
+                top: 165px;
+                left: 8px;
+                right: auto;
+            }
+        }
     </style>
 </head>
 
 <body>
 
 <header>
-    <h1>🚗 Localiza + </h1>
+    <h1>🚗 Localiza +</h1>
     <p>Sistema inteligente de estacionamento urbano</p>
 
     <div class="painel">
-    <span>🟢 Livres: <strong id="livres">0</strong></span>
-
-    <span>🔴 Ocupadas: <strong id="ocupadas">0</strong></span>
-
-    <span>🅿️ Total: <strong id="total">0</strong></span>
-
-    <span>📊 Ocupação: <strong id="ocupacao">0%</strong></span>
-</div>
+        <span>🟢 Livres: <strong id="livres">0</strong></span>
+        <span>🔴 Ocupadas: <strong id="ocupadas">0</strong></span>
+        <span>🅿️ Total: <strong id="total">0</strong></span>
+        <span>📊 Ocupação: <strong id="ocupacao">0%</strong></span>
+    </div>
 </header>
 
 <div id="map"></div>
+
 <div id="painelProximas" role="region" aria-label="Vagas próximas">
     <button type="button" id="fecharProximas" aria-label="Fechar painel">×</button>
     <h3>📍 Vagas próximas de mim</h3>
@@ -163,8 +217,8 @@ header p {
 
 <script>
 
-    // Centro inicial do mapa
-    const mapa = L.map('map', {
+// Centro inicial do mapa
+const mapa = L.map('map', {
     maxZoom: 22,
     zoomSnap: 0.5,
     zoomDelta: 0.5
@@ -181,20 +235,24 @@ botaoLocalizacao.onAdd = function() {
     div.id = "controlesLocalizacao";
 
     div.innerHTML = `
-        <button id="btnLocalizacao" type="button" title="Minha localização" aria-label="Minha localização" style="
-            background:white;
-            border:none;
-            border-radius:6px;
-            padding:0;
-            width:34px;
-            height:34px;
-            font-size:16px;
-            line-height:1;
-            cursor:pointer;
-            box-shadow:0 2px 8px rgba(0,0,0,0.3);
-        ">
+        <button id="btnLocalizacao" type="button"
+            title="Minha localização"
+            aria-label="Minha localização"
+            style="
+                background:white;
+                border:none;
+                border-radius:6px;
+                padding:0;
+                width:34px;
+                height:34px;
+                font-size:16px;
+                line-height:1;
+                cursor:pointer;
+                box-shadow:0 2px 8px rgba(0,0,0,0.3);
+            ">
             📍
         </button>
+
         <button id="btnProximas" style="
             background:#111827;
             color:white;
@@ -219,14 +277,28 @@ let ultimaLocalizacaoUsuario = null;
 let vagasCache = [];
 let camadaRota = null;
 
+// NOVA FUNÇÃO: RETIRAR TRAJETO DO MAPA
+function retirarTrajeto() {
+
+    if (camadaRota) {
+        mapa.removeLayer(camadaRota);
+        camadaRota = null;
+    }
+
+    // Fecha o popup da rota
+    mapa.closePopup();
+}
+
 function distanciaMetros(lat1, lon1, lat2, lon2) {
     const R = 6371000;
     const rad = valor => valor * Math.PI / 180;
     const dLat = rad(lat2 - lat1);
     const dLon = rad(lon2 - lon1);
+
     const a = Math.sin(dLat / 2) ** 2 +
         Math.cos(rad(lat1)) * Math.cos(rad(lat2)) *
         Math.sin(dLon / 2) ** 2;
+
     return 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
@@ -237,9 +309,11 @@ function formatarDistancia(metros) {
 }
 
 function exibirVagasProximas() {
+
     const painel = document.getElementById('painelProximas');
     const estado = document.getElementById('estadoProximas');
     const lista = document.getElementById('listaProximas');
+
     painel.style.display = 'block';
     lista.innerHTML = '';
 
@@ -249,9 +323,13 @@ function exibirVagasProximas() {
     }
 
     const {lat, lng} = ultimaLocalizacaoUsuario;
+
     const proximas = vagasCache
         .filter(v => Number.isFinite(v.latitude) && Number.isFinite(v.longitude))
-        .map(v => ({...v, distancia: distanciaMetros(lat, lng, v.latitude, v.longitude)}))
+        .map(v => ({
+            ...v,
+            distancia: distanciaMetros(lat, lng, v.latitude, v.longitude)
+        }))
         .sort((a, b) => a.distancia - b.distancia);
 
     if (!proximas.length) {
@@ -260,53 +338,75 @@ function exibirVagasProximas() {
     }
 
     const livres = proximas.filter(v => v.status === 'livre');
+
     estado.textContent = livres.length
         ? `Encontramos ${livres.length} vaga(s) livre(s). Mostrando as mais próximas primeiro.`
         : 'No momento, não há vagas livres cadastradas próximas. Veja as vagas ocupadas abaixo.';
 
     proximas.slice(0, 6).forEach(vaga => {
+
         const linha = document.createElement('div');
         linha.className = 'vaga-proxima';
+
         const status = vaga.status === 'livre' ? '🟢 Livre' : '🔴 Ocupada';
+
         linha.innerHTML = `
             <div><strong>${vaga.codigo}</strong> — ${status}</div>
             <div>Distância em linha reta: ${formatarDistancia(vaga.distancia)}</div>
-            <button type="button">Traçar rota</button>
+            <button type="button">Traçar rota no mapa</button>
         `;
-        linha.querySelector('button').textContent = 'Traçar rota no mapa';
+
         linha.querySelector('button').onclick = async () => {
 
-        // Fecha o painel de vagas próximas
-        document.getElementById('painelProximas').style.display = 'none';
+            document.getElementById('painelProximas').style.display = 'none';
 
-         if (!ultimaLocalizacaoUsuario) {
-            localizarUsuario(true);
-            return;
-        }
+            if (!ultimaLocalizacaoUsuario) {
+                localizarUsuario(true);
+                return;
+            }
 
             const botaoRota = linha.querySelector('button');
+
             botaoRota.disabled = true;
             botaoRota.textContent = 'Calculando rota…';
+
             estado.textContent = `Calculando o trajeto até ${vaga.codigo}…`;
 
             try {
-                // OSRM recebe coordenadas na ordem longitude,latitude.
-                const origem = `${ultimaLocalizacaoUsuario.lng},${ultimaLocalizacaoUsuario.lat}`;
-                const destino = `${vaga.longitude},${vaga.latitude}`;
-                const url = `https://router.project-osrm.org/route/v1/driving/${origem};${destino}?overview=full&geometries=geojson&steps=true`;
+
+                const origem =
+                    `${ultimaLocalizacaoUsuario.lng},${ultimaLocalizacaoUsuario.lat}`;
+
+                const destino =
+                    `${vaga.longitude},${vaga.latitude}`;
+
+                const url =
+                    `https://router.project-osrm.org/route/v1/driving/${origem};${destino}?overview=full&geometries=geojson&steps=true`;
+
                 const resposta = await fetch(url);
 
-                if (!resposta.ok) throw new Error('O serviço de rotas não respondeu.');
+                if (!resposta.ok) {
+                    throw new Error('O serviço de rotas não respondeu.');
+                }
+
                 const dados = await resposta.json();
 
                 if (dados.code !== 'Ok' || !dados.routes || !dados.routes.length) {
                     throw new Error('Não foi possível encontrar uma rota viária para esta vaga.');
                 }
 
-                if (camadaRota) mapa.removeLayer(camadaRota);
+                // Remove a rota anterior, se existir
+                if (camadaRota) {
+                    mapa.removeLayer(camadaRota);
+                    camadaRota = null;
+                }
 
                 const rota = dados.routes[0];
-                const coordenadas = rota.geometry.coordinates.map(([lng, lat]) => [lat, lng]);
+
+                const coordenadas = rota.geometry.coordinates.map(
+                    ([lng, lat]) => [lat, lng]
+                );
+
                 camadaRota = L.polyline(coordenadas, {
                     color: '#2563eb',
                     weight: 6,
@@ -314,100 +414,170 @@ function exibirVagasProximas() {
                     lineJoin: 'round'
                 }).addTo(mapa);
 
-                mapa.fitBounds(camadaRota.getBounds(), {padding: [45, 45]});
+                mapa.fitBounds(camadaRota.getBounds(), {
+                    padding: [45, 45]
+                });
+
+                // Popup com botão para retirar trajeto
                 L.popup()
                     .setLatLng([vaga.latitude, vaga.longitude])
                     .setContent(`
-    <div style="min-width:180px;">
-        <strong>${vaga.codigo}</strong><br>
-        Trajeto: ${formatarDistancia(rota.distance)}<br>
-        Tempo estimado: ${Math.max(1, Math.round(rota.duration / 60))} min
+                        <div style="min-width:180px;">
 
-        <a
-            href="https://www.google.com/maps/dir/?api=1&destination=${vaga.latitude},${vaga.longitude}&travelmode=driving&dir_action=navigate"
-            target="_blank"
-            rel="noopener noreferrer"
-            style="
-                display:block;
-                margin-top:10px;
-                padding:10px;
-                background:#2563eb;
-                color:white;
-                text-align:center;
-                text-decoration:none;
-                border-radius:7px;
-                font-weight:bold;
-            ">
-            Iniciar navegação
-        </a>
-    </div>
-`)
+                            <strong>${vaga.codigo}</strong><br>
+
+                            Trajeto: ${formatarDistancia(rota.distance)}<br>
+
+                            Tempo estimado:
+                            ${Math.max(1, Math.round(rota.duration / 60))} min
+
+                            <a
+                                href="https://www.google.com/maps/dir/?api=1&destination=${vaga.latitude},${vaga.longitude}&travelmode=driving&dir_action=navigate"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                style="
+                                    display:block;
+                                    margin-top:10px;
+                                    padding:10px;
+                                    background:#2563eb;
+                                    color:white;
+                                    text-align:center;
+                                    text-decoration:none;
+                                    border-radius:7px;
+                                    font-weight:bold;
+                                ">
+                                Iniciar navegação
+                            </a>
+
+                            <button
+                                id="btnRetirarTrajeto"
+                                type="button"
+                                style="
+                                    display:block;
+                                    width:100%;
+                                    margin-top:8px;
+                                    padding:10px;
+                                    background:#dc2626;
+                                    color:white;
+                                    border:none;
+                                    border-radius:7px;
+                                    font-weight:bold;
+                                    cursor:pointer;
+                                ">
+                                ✕ Retirar trajeto
+                            </button>
+
+                        </div>
+                    `)
                     .openOn(mapa);
 
-                estado.textContent = `Rota até ${vaga.codigo}: ${formatarDistancia(rota.distance)} · aproximadamente ${Math.max(1, Math.round(rota.duration / 60))} min.`;
+                // Ação do botão para remover o trajeto
+                const btnRetirar = document.getElementById('btnRetirarTrajeto');
+
+                if (btnRetirar) {
+                    btnRetirar.addEventListener('click', retirarTrajeto);
+                }
+
+                estado.textContent =
+                    `Rota até ${vaga.codigo}: ${formatarDistancia(rota.distance)} · aproximadamente ${Math.max(1, Math.round(rota.duration / 60))} min.`;
+
                 botaoRota.textContent = 'Atualizar rota';
+
             } catch (erro) {
+
                 console.error('Erro ao calcular rota:', erro);
-                estado.textContent = erro.message || 'Não foi possível calcular a rota. Tente novamente.';
+
+                estado.textContent =
+                    erro.message || 'Não foi possível calcular a rota. Tente novamente.';
+
                 botaoRota.textContent = 'Tentar novamente';
+
             } finally {
+
                 botaoRota.disabled = false;
+
             }
         };
+
         lista.appendChild(linha);
     });
 }
 
 function localizarUsuario(mostrarProximas = false) {
+
     if (!navigator.geolocation) {
         alert('Este navegador não oferece suporte à localização.');
         return;
     }
+
     if (mostrarProximas) {
         document.getElementById('painelProximas').style.display = 'block';
-        document.getElementById('estadoProximas').textContent = 'Solicitando permissão de localização…';
+        document.getElementById('estadoProximas').textContent =
+            'Solicitando permissão de localização…';
     }
 
     navigator.geolocation.getCurrentPosition(
+
         posicao => {
+
             const lat = posicao.coords.latitude;
             const lng = posicao.coords.longitude;
+
             ultimaLocalizacaoUsuario = {lat, lng};
 
             if (marcadorUsuario) mapa.removeLayer(marcadorUsuario);
             if (circuloPrecisao) mapa.removeLayer(circuloPrecisao);
 
             marcadorUsuario = L.circleMarker([lat, lng], {
-                radius: 9, color: '#ffffff', weight: 3,
-                fillColor: '#2563eb', fillOpacity: 1
+                radius: 9,
+                color: '#ffffff',
+                weight: 3,
+                fillColor: '#2563eb',
+                fillOpacity: 1
             }).addTo(mapa).bindPopup('📍 Você está aqui');
 
             circuloPrecisao = L.circle([lat, lng], {
                 radius: posicao.coords.accuracy || 30,
-                color: '#2563eb', weight: 1, fillOpacity: 0.08
+                color: '#2563eb',
+                weight: 1,
+                fillOpacity: 0.08
             }).addTo(mapa);
 
             mapa.setView([lat, lng], 18);
-            if (mostrarProximas) exibirVagasProximas();
+
+            if (mostrarProximas) {
+                exibirVagasProximas();
+            }
         },
+
         erro => {
+
             const mensagens = {
                 1: 'Permita o acesso à localização no navegador para encontrar vagas próximas.',
                 2: 'Não foi possível determinar sua localização. Verifique o GPS ou a conexão.',
                 3: 'A localização demorou demais. Tente novamente.'
             };
+
             alert(mensagens[erro.code] || 'Não foi possível obter sua localização.');
+
             if (mostrarProximas) {
                 document.getElementById('estadoProximas').textContent =
                     'Não foi possível obter a localização. Permita o acesso no navegador e tente novamente.';
             }
         },
-        {enableHighAccuracy: true, timeout: 15000, maximumAge: 10000}
+
+        {
+            enableHighAccuracy: true,
+            timeout: 15000,
+            maximumAge: 10000
+        }
     );
 }
 
 document.getElementById('btnLocalizacao').onclick = () => localizarUsuario(false);
+
 document.getElementById('btnProximas').onclick = () => localizarUsuario(true);
+
 document.getElementById('fecharProximas').onclick = () => {
     document.getElementById('painelProximas').style.display = 'none';
 };
@@ -420,12 +590,77 @@ busca.onAdd = function() {
     const div = L.DomUtil.create('div');
 
     div.innerHTML = `
-        <div id="controleBusca" style="position:relative;z-index:2500;width:min(280px,calc(100vw - 58px));max-width:calc(100vw - 58px);box-sizing:border-box;background:white;padding:8px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.3);display:flex;align-items:flex-start;gap:5px;">
+        <div id="controleBusca"
+            style="
+                position:relative;
+                z-index:2500;
+                width:min(280px,calc(100vw - 58px));
+                max-width:calc(100vw - 58px);
+                box-sizing:border-box;
+                background:white;
+                padding:8px;
+                border-radius:8px;
+                box-shadow:0 2px 8px rgba(0,0,0,0.3);
+                display:flex;
+                align-items:flex-start;
+                gap:5px;
+            ">
+
             <div style="position:relative;flex:1 1 auto;min-width:0;">
-                <input id="campoBusca" type="text" autocomplete="off" placeholder="🔎 Pesquisar endereço" style="display:block;width:100%;min-width:0;box-sizing:border-box;padding:8px;border:1px solid #ccc;border-radius:5px;outline:none;">
-                <div id="sugestoesBusca" role="listbox" style="display:none;position:absolute;top:calc(100% + 4px);left:0;right:0;width:auto;max-width:calc(100vw - 58px);max-height:220px;overflow-y:auto;background:white;border:1px solid #d1d5db;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.25);z-index:3000;"></div>
+
+                <input
+                    id="campoBusca"
+                    type="text"
+                    autocomplete="off"
+                    placeholder="🔎 Pesquisar endereço"
+                    style="
+                        display:block;
+                        width:100%;
+                        min-width:0;
+                        box-sizing:border-box;
+                        padding:8px;
+                        border:1px solid #ccc;
+                        border-radius:5px;
+                        outline:none;
+                    ">
+
+                <div
+                    id="sugestoesBusca"
+                    role="listbox"
+                    style="
+                        display:none;
+                        position:absolute;
+                        top:calc(100% + 4px);
+                        left:0;
+                        right:0;
+                        width:auto;
+                        max-width:calc(100vw - 58px);
+                        max-height:220px;
+                        overflow-y:auto;
+                        background:white;
+                        border:1px solid #d1d5db;
+                        border-radius:6px;
+                        box-shadow:0 4px 12px rgba(0,0,0,.25);
+                        z-index:3000;
+                    ">
+                </div>
+
             </div>
-            <button id="btnBuscar" style="flex:0 0 auto;padding:8px 10px;border:none;border-radius:5px;background:#111827;color:white;cursor:pointer;">Buscar</button>
+
+            <button
+                id="btnBuscar"
+                style="
+                    flex:0 0 auto;
+                    padding:8px 10px;
+                    border:none;
+                    border-radius:5px;
+                    background:#111827;
+                    color:white;
+                    cursor:pointer;
+                ">
+                Buscar
+            </button>
+
         </div>
     `;
 
@@ -436,411 +671,480 @@ busca.onAdd = function() {
 
 busca.addTo(mapa);
 
-// Ordem visual: pesquisa, localizar/vagas próximas e zoom.
+// Ordem visual: pesquisa, localizar/vagas próximas e zoom
 mapa.zoomControl.setPosition('topleft');
+
 setTimeout(() => {
+
     const canto = document.querySelector('.leaflet-top.leaflet-left');
-    const buscaEl = document.getElementById('campoBusca')?.closest('.leaflet-control');
-    const localEl = document.getElementById('controlesLocalizacao')?.closest('.leaflet-control');
-    const zoomEl = canto && canto.querySelector('.leaflet-control-zoom');
+
+    const buscaEl =
+        document.getElementById('campoBusca')?.closest('.leaflet-control');
+
+    const localEl =
+        document.getElementById('controlesLocalizacao')?.closest('.leaflet-control');
+
+    const zoomEl =
+        canto && canto.querySelector('.leaflet-control-zoom');
+
     if (canto && buscaEl && localEl && zoomEl) {
         canto.appendChild(buscaEl);
         canto.appendChild(localEl);
         canto.appendChild(zoomEl);
     }
+
 }, 0);
 
 const campoBusca = document.getElementById('campoBusca');
 const sugestoesBusca = document.getElementById('sugestoesBusca');
+
 let temporizadorBusca = null;
 let resultadosBusca = [];
 let marcadorBusca = null;
 
 function selecionarEndereco(resultado) {
+
     const latitude = parseFloat(resultado.lat);
     const longitude = parseFloat(resultado.lon);
+
     campoBusca.value = resultado.display_name;
     sugestoesBusca.style.display = 'none';
+
     mapa.setView([latitude, longitude], 18);
+
     if (marcadorBusca) mapa.removeLayer(marcadorBusca);
-    marcadorBusca = L.marker([latitude, longitude]).addTo(mapa)
-        .bindPopup(resultado.display_name).openPopup();
+
+    marcadorBusca = L.marker([latitude, longitude])
+        .addTo(mapa)
+        .bindPopup(resultado.display_name)
+        .openPopup();
 }
 
 async function buscarEnderecos(mostrarAlerta = false) {
+
     const endereco = campoBusca.value.trim();
+
     if (!endereco) {
         sugestoesBusca.style.display = 'none';
+
         if (mostrarAlerta) alert('Digite um endereço.');
+
         return;
     }
+
     try {
+
         const resposta = await fetch(
-            'https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=5&countrycodes=br&q=' + encodeURIComponent(endereco)
+            'https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=5&countrycodes=br&q=' +
+            encodeURIComponent(endereco)
         );
+
         if (!resposta.ok) throw new Error('Falha na pesquisa');
+
         resultadosBusca = await resposta.json();
+
         sugestoesBusca.innerHTML = '';
+
         if (!resultadosBusca.length) {
+
             sugestoesBusca.style.display = 'none';
+
             if (mostrarAlerta) alert('Endereço não encontrado.');
+
             return;
         }
+
         resultadosBusca.forEach((resultado, indice) => {
+
             const item = document.createElement('button');
+
             item.type = 'button';
             item.setAttribute('role', 'option');
             item.textContent = resultado.display_name;
-            item.style.cssText = 'display:block;width:100%;padding:10px;text-align:left;border:0;border-bottom:1px solid #eee;background:white;color:#111827;cursor:pointer;font-size:12px;line-height:1.4;';
-            item.addEventListener('mouseenter', () => item.style.background = '#f3f4f6');
-            item.addEventListener('mouseleave', () => item.style.background = 'white');
+
+            item.style.cssText =
+                'display:block;width:100%;padding:10px;text-align:left;border:0;border-bottom:1px solid #eee;background:white;color:#111827;cursor:pointer;font-size:12px;line-height:1.4;';
+
+            item.addEventListener('mouseenter', () => {
+                item.style.background = '#f3f4f6';
+            });
+
+            item.addEventListener('mouseleave', () => {
+                item.style.background = 'white';
+            });
+
             item.addEventListener('click', () => selecionarEndereco(resultado));
+
             sugestoesBusca.appendChild(item);
         });
+
         sugestoesBusca.style.display = 'block';
-        if (mostrarAlerta && resultadosBusca.length === 1) selecionarEndereco(resultadosBusca[0]);
+
+        if (mostrarAlerta && resultadosBusca.length === 1) {
+            selecionarEndereco(resultadosBusca[0]);
+        }
+
     } catch (erro) {
+
         console.error('Erro na busca:', erro);
+
         sugestoesBusca.style.display = 'none';
-        if (mostrarAlerta) alert('Não foi possível pesquisar o endereço. Verifique sua conexão e tente novamente.');
+
+        if (mostrarAlerta) {
+            alert('Não foi possível pesquisar o endereço. Verifique sua conexão e tente novamente.');
+        }
     }
 }
 
 campoBusca.addEventListener('input', () => {
+
     clearTimeout(temporizadorBusca);
+
     if (campoBusca.value.trim().length < 3) {
         sugestoesBusca.style.display = 'none';
         return;
     }
-    temporizadorBusca = setTimeout(() => buscarEnderecos(false), 600);
+
+    temporizadorBusca = setTimeout(
+        () => buscarEnderecos(false),
+        600
+    );
 });
 
 campoBusca.addEventListener('keydown', event => {
+
     if (event.key === 'Enter') {
         event.preventDefault();
         buscarEnderecos(true);
+
     } else if (event.key === 'Escape') {
         sugestoesBusca.style.display = 'none';
     }
 });
 
 document.getElementById('btnBuscar').onclick = () => buscarEnderecos(true);
+
 document.addEventListener('click', event => {
-    if (!event.target.closest('#campoBusca') && !event.target.closest('#sugestoesBusca')) {
+
+    if (
+        !event.target.closest('#campoBusca') &&
+        !event.target.closest('#sugestoesBusca')
+    ) {
         sugestoesBusca.style.display = 'none';
     }
 });
 
-    // Mapa OpenStreetMap
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+// Mapa OpenStreetMap
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 22,
     maxNativeZoom: 19,
     attribution: '&copy; OpenStreetMap contributors'
-    }).addTo(mapa);
+}).addTo(mapa);
 
+// Guarda os marcadores das vagas
+const marcadores = {};
 
-    // Guarda os marcadores das vagas
-    const marcadores = {};
+// Cria o marcador de uma vaga
+function criarMarcador(vaga) {
 
+    let cor;
 
-    // Cria o marcador de uma vaga
-    function criarMarcador(vaga) {
-
-        let cor;
-
-        if (vaga.status === "livre") {
-            cor = "green";
-        } else {
-            cor = "red";
-        }
-
-
-
-const icone = L.divIcon({
-    className: '',
-    html: `
-        <div style="
-            width: 42px;
-            height: 42px;
-            background: ${cor};
-            border: 3px solid white;
-            border-radius: 50% 50% 50% 0;
-            transform: rotate(-45deg);
-            box-shadow: 0 2px 6px rgba(0,0,0,0.35);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        ">
-            <span style="
-                color: white;
-                font-weight: bold;
-                font-size: 11px;
-                transform: rotate(45deg);
-            ">
-                ${vaga.codigo}
-            </span>
-        </div>
-    `,
-    iconSize: [48, 48],
-    iconAnchor: [24, 48]
-});
-
-        return L.marker(
-            [vaga.latitude, vaga.longitude],
-            { icon: icone }
-        );
-    }
-
-
-    // Busca as vagas na API
-    async function atualizarVagas() {
-
-        try {
-
-            const resposta = await fetch('/vagas');
-
-            const vagasRecebidas = await resposta.json();
-
-            // Quatro vagas deslocadas para o lado da rua,
-            // mantendo a diagonal e o espaçamento entre elas.
-            const posicoesRua15 = [
-                { latitude: -23.087922, longitude: -47.215991 }, // V01
-                { latitude: -23.088061, longitude: -47.216067 }, // V02
-                { latitude: -23.088200, longitude: -47.216142 }, // V03
-                { latitude: -23.088339, longitude: -47.216218 }  // V04
-            ];
-
-            const vagas = vagasRecebidas
-                .slice()
-                .sort((a, b) => String(a.codigo).localeCompare(String(b.codigo), 'pt-BR', { numeric: true }))
-                .slice(0, 4)
-                .map((vaga, indice) => ({ ...vaga, ...posicoesRua15[indice] }));
-
-            vagasCache = vagas;
-
-            // Remove marcadores de vagas que não fazem mais parte das quatro exibidas.
-            Object.keys(marcadores).forEach(codigo => {
-                if (!vagas.some(vaga => vaga.codigo === codigo)) {
-                    mapa.removeLayer(marcadores[codigo]);
-                    delete marcadores[codigo];
-                }
-            });
-
-            let livres = 0;
-let ocupadas = 0;
-
-vagas.forEach(vaga => {
     if (vaga.status === "livre") {
-        livres++;
+        cor = "green";
     } else {
-        ocupadas++;
-    }
-});
-
-let total = vagas.length;
-let percentual = 0;
-
-if (total > 0) {
-    percentual = Math.round((ocupadas / total) * 100);
-}
-
-document.getElementById("livres").textContent = livres;
-document.getElementById("ocupadas").textContent = ocupadas;
-document.getElementById("total").textContent = total;
-document.getElementById("ocupacao").textContent = percentual + "%";
-
-if (ultimaLocalizacaoUsuario &&
-    document.getElementById('painelProximas').style.display !== 'none') {
-    exibirVagasProximas();
-}
-
-vagas.forEach(vaga => {
-
-    const marcadorExistente = marcadores[vaga.codigo];
-
-    // Se o marcador já existe e o status não mudou,
-    // não recria o marcador
-    if (
-        marcadorExistente &&
-        marcadorExistente._status === vaga.status
-    ) {
-        return;
+        cor = "red";
     }
 
-    // Se o marcador existe e o status mudou, remove o antigo
-    if (marcadorExistente) {
-        mapa.removeLayer(marcadorExistente);
-    }
+    const icone = L.divIcon({
 
-    const marcador = criarMarcador(vaga);
+        className: '',
 
-    marcador._status = vaga.status;
+        html: `
+            <div style="
+                width:42px;
+                height:42px;
+                background:${cor};
+                border:3px solid white;
+                border-radius:50% 50% 50% 0;
+                transform:rotate(-45deg);
+                box-shadow:0 2px 6px rgba(0,0,0,0.35);
+                display:flex;
+                align-items:center;
+                justify-content:center;
+            ">
+                <span style="
+                    color:white;
+                    font-weight:bold;
+                    font-size:11px;
+                    transform:rotate(45deg);
+                ">
+                    ${vaga.codigo}
+                </span>
+            </div>
+        `,
 
-    marcador.bindPopup(`
-    <div class="info" style="
-    min-width:170px;
-    max-width:190px;
-    font-size:13px;
-    ">
-
-        <h3 style="
-    margin:0 0 8px 0;
-    font-size:16px;
-">
-    🚗 ${vaga.codigo}
-</h3>
-
-        <p style="margin:4px 0;">
-    <strong>Status:</strong>
-    <span class="${vaga.status}">
-        ${vaga.status.toUpperCase()}
-    </span>
-</p>
-
-<p style="margin:4px 0;">
-    <strong>ID da vaga:</strong> ${vaga.id}
-</p>
-
-<p style="margin:4px 0;">
-    <strong>Local:</strong><br>
-    Praça Prudente de Moraes
-</p>
-
-        <hr style="margin:8px 0;">
-
-        <h4 style="
-    margin:8px 0 6px 0;
-    font-size:14px;
-">
-    📋 Histórico recente
-</h4>
-
-        <div id="historico-${vaga.codigo}">
-            Carregando histórico...
-        </div>
-
-                    </div>
-    `, {
-        closeButton: true,
-        autoClose: true,
-        closeOnClick: true,
-        maxWidth: 220,
-        minWidth: 180
+        iconSize: [48, 48],
+        iconAnchor: [24, 48]
     });
 
+    return L.marker(
+        [vaga.latitude, vaga.longitude],
+        { icon: icone }
+    );
+}
 
-marcador.on('popupopen', async function() {
-
-    const container =
-        document.getElementById(`historico-${vaga.codigo}`);
-
-    if (!container) {
-        return;
-    }
+// Busca as vagas na API
+async function atualizarVagas() {
 
     try {
 
-        const resposta =
-            await fetch('/historico');
+        const resposta = await fetch('/vagas');
 
-        const historico =
-            await resposta.json();
+        const vagasRecebidas = await resposta.json();
 
-        const registrosVaga =
-            historico.filter(
-                registro => registro.vaga === vaga.codigo
-            );
+        // Quatro vagas deslocadas para o lado da rua
+        const posicoesRua15 = [
 
-        if (registrosVaga.length === 0) {
+            { latitude: -23.087922, longitude: -47.215991 }, // V01
+            { latitude: -23.088061, longitude: -47.216067 }, // V02
+            { latitude: -23.088200, longitude: -47.216142 }, // V03
+            { latitude: -23.088339, longitude: -47.216218 }  // V04
 
-            container.innerHTML =
-                '<p>Nenhum histórico encontrado.</p>';
+        ];
 
-            return;
+        const vagas = vagasRecebidas
+            .slice()
+            .sort((a, b) =>
+                String(a.codigo).localeCompare(
+                    String(b.codigo),
+                    'pt-BR',
+                    { numeric: true }
+                )
+            )
+            .slice(0, 4)
+            .map((vaga, indice) => ({
+                ...vaga,
+                ...posicoesRua15[indice]
+            }));
+
+        vagasCache = vagas;
+
+        // Remove marcadores de vagas que não fazem mais parte das quatro exibidas
+        Object.keys(marcadores).forEach(codigo => {
+
+            if (!vagas.some(vaga => vaga.codigo === codigo)) {
+
+                mapa.removeLayer(marcadores[codigo]);
+
+                delete marcadores[codigo];
+            }
+        });
+
+        let livres = 0;
+        let ocupadas = 0;
+
+        vagas.forEach(vaga => {
+
+            if (vaga.status === "livre") {
+                livres++;
+            } else {
+                ocupadas++;
+            }
+        });
+
+        let total = vagas.length;
+        let percentual = 0;
+
+        if (total > 0) {
+            percentual = Math.round((ocupadas / total) * 100);
         }
 
-        container.innerHTML = '';
+        document.getElementById("livres").textContent = livres;
+        document.getElementById("ocupadas").textContent = ocupadas;
+        document.getElementById("total").textContent = total;
+        document.getElementById("ocupacao").textContent = percentual + "%";
 
-        registrosVaga.slice(0, 3).forEach(registro => {
+        if (
+            ultimaLocalizacaoUsuario &&
+            document.getElementById('painelProximas').style.display !== 'none'
+        ) {
+            exibirVagasProximas();
+        }
 
-            const dataRecebida = registro.data_hora;
+        vagas.forEach(vaga => {
 
-            const temFusoHorario =
-                /Z$|[+-]\d{2}:\d{2}$/.test(dataRecebida);
+            const marcadorExistente = marcadores[vaga.codigo];
 
-            const data = new Date(
-                temFusoHorario ? dataRecebida : dataRecebida + 'Z'
-            );
+            // Se o marcador já existe e o status não mudou, não recria
+            if (
+                marcadorExistente &&
+                marcadorExistente._status === vaga.status
+            ) {
+                return;
+            }
 
-            const dataFormatada = data.toLocaleString('pt-BR', {
-                timeZone: 'America/Sao_Paulo'
+            // Se o marcador existe e o status mudou, remove o antigo
+            if (marcadorExistente) {
+                mapa.removeLayer(marcadorExistente);
+            }
+
+            const marcador = criarMarcador(vaga);
+
+            marcador._status = vaga.status;
+
+            marcador.bindPopup(`
+                <div class="info" style="
+                    min-width:170px;
+                    max-width:190px;
+                ">
+
+                    <h3 style="
+                        margin:0 0 8px 0;
+                        font-size:16px;
+                    ">
+                        🚗 ${vaga.codigo}
+                    </h3>
+
+                    <p style="margin:4px 0;">
+                        <strong>Status:</strong>
+                        <span class="${vaga.status}">
+                            ${vaga.status.toUpperCase()}
+                        </span>
+                    </p>
+
+                    <p style="margin:4px 0;">
+                        <strong>ID da vaga:</strong> ${vaga.id}
+                    </p>
+
+                    <p style="margin:4px 0;">
+                        <strong>Local:</strong><br>
+                        Praça Prudente de Moraes
+                    </p>
+
+                    <hr style="margin:8px 0;">
+
+                    <h4 style="
+                        margin:8px 0 6px 0;
+                        font-size:14px;
+                    ">
+                        📋 Histórico recente
+                    </h4>
+
+                    <div id="historico-${vaga.codigo}">
+                        Carregando histórico...
+                    </div>
+
+                </div>
+            `, {
+                closeButton: true,
+                autoClose: true,
+                closeOnClick: true,
+                maxWidth: 220,
+                minWidth: 180
             });
 
-            const statusTexto =
-                registro.status === 'livre'
-                    ? '🟢 Livre'
-                    : '🔴 Ocupada';
+            marcador.on('popupopen', async function() {
 
-            const linha =
-                document.createElement('div');
+                const container =
+                    document.getElementById(`historico-${vaga.codigo}`);
 
-            linha.style.marginBottom = '4px';
-linha.style.fontSize = '12px';
+                if (!container) {
+                    return;
+                }
 
-            linha.innerHTML = `
-                <div>
-                    <strong>${statusTexto}</strong>
-                </div>
+                try {
 
-                <div style="
-                    color:#666;
-                    font-size:12px;
-                ">
-                    ${dataFormatada}
-                </div>
-            `;
+                    const resposta = await fetch('/historico');
 
-            container.appendChild(linha);
+                    const historico = await resposta.json();
+
+                    const registrosVaga = historico.filter(
+                        registro => registro.vaga === vaga.codigo
+                    );
+
+                    if (registrosVaga.length === 0) {
+
+                        container.innerHTML =
+                            '<p>Nenhum histórico encontrado.</p>';
+
+                        return;
+                    }
+
+                    container.innerHTML = '';
+
+                    registrosVaga.slice(0, 3).forEach(registro => {
+
+                        const dataRecebida = registro.data_hora;
+
+                        const temFusoHorario =
+                            /Z$|[+-]\d{2}:\d{2}$/.test(dataRecebida);
+
+                        const data = new Date(
+                            temFusoHorario
+                                ? dataRecebida
+                                : dataRecebida + 'Z'
+                        );
+
+                        const dataFormatada = data.toLocaleString('pt-BR', {
+                            timeZone: 'America/Sao_Paulo'
+                        });
+
+                        const statusTexto =
+                            registro.status === 'livre'
+                                ? '🟢 Livre'
+                                : '🔴 Ocupada';
+
+                        const linha = document.createElement('div');
+
+                        linha.style.marginBottom = '4px';
+                        linha.style.fontSize = '12px';
+
+                        linha.innerHTML = `
+                            <div>
+                                <strong>${statusTexto}</strong>
+                            </div>
+
+                            <div style="
+                                color:#666;
+                                font-size:12px;
+                            ">
+                                ${dataFormatada}
+                            </div>
+                        `;
+
+                        container.appendChild(linha);
+                    });
+
+                } catch (erro) {
+
+                    console.error('Erro ao carregar histórico:', erro);
+
+                    container.innerHTML =
+                        '<p>Erro ao carregar histórico.</p>';
+                }
+            });
+
+            marcador.addTo(mapa);
+
+            marcadores[vaga.codigo] = marcador;
 
         });
 
     } catch (erro) {
 
-        console.error(
-            'Erro ao carregar histórico:',
-            erro
-        );
+        console.error("Erro ao buscar vagas:", erro);
 
-        container.innerHTML =
-            '<p>Erro ao carregar histórico.</p>';
     }
+}
 
-});
+// Primeira atualização
+atualizarVagas();
 
-    marcador.addTo(mapa);
-
-    marcadores[vaga.codigo] = marcador;
-
-});
-
-        } catch (erro) {
-
-            console.error(
-                "Erro ao buscar vagas:",
-                erro
-            );
-
-        }
-    }
-
-
-    // Primeira atualização
-    atualizarVagas();
-
-    // Atualiza a cada 5 segundos
-    setInterval(atualizarVagas, 200);
+// Atualiza a cada 200 milissegundos
+setInterval(atualizarVagas, 200);
 
 </script>
 
 </body>
 </html>
+
